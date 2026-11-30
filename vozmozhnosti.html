@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TBLB7PZF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Возможности бота — FansCash</title>
+  <meta name="description" content="Тарифы, бонусы, напоминания, вход в канал и свои механики: интерфейс и сценарии бота вы описываете сами или поручаете ИИ." />
+  <meta name="theme-color" content="#090514" />
+  <link rel="icon" href="assets/favicon.png" />
+  <script>(function(){var d=document.documentElement;try{var v=sessionStorage.getItem("fx-v");if(v){v=JSON.parse(v);d.style.setProperty("--vx",v[0]+"%");d.style.setProperty("--vy",v[1]+"%");sessionStorage.removeItem("fx-v");d.classList.add("fx-arrive")}else if(!sessionStorage.getItem("fx-boot")&&!matchMedia("(prefers-reduced-motion: reduce), (hover: none), (max-width: 680px)").matches){d.classList.add("fx-boot")}sessionStorage.setItem("fx-boot","1")}catch(e){}})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.fa845c266e.css" />
+  <link rel="stylesheet" href="css/site.b6d54a4763.css" />
+</head>
+<body data-page="bot">
+  <div class="fx-boot-ov" aria-hidden="true"><div class="fx-boot-ov__c"><div class="fx-boot-ov__ring"><svg viewBox="0 0 148 148"><defs><linearGradient id="fxBootG" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#9b6bff"/><stop offset="1" stop-color="#ff8ad4"/></linearGradient></defs><circle class="r0" cx="74" cy="74" r="70"/><circle class="r2" cx="74" cy="74" r="62"/><circle class="r1" cx="74" cy="74" r="70"/></svg><img src="assets/logo-mark.webp" alt="" /></div><div class="fx-boot-ov__t">FansCash <b>000</b></div><div class="fx-boot-ov__bar"><i></i></div></div><i class="fx-boot-ov__line"></i></div>
+  <div class="scene" aria-hidden="true"><i class="scene__l1"></i><i class="scene__l2"></i><i class="scene__grid"></i></div>
+  <div class="progress" aria-hidden="true"><i id="progress"></i></div>
+
+  <header class="nav" id="nav">
+    <a href="index.html" class="brand" aria-label="FansCash — на главную">
+      <img class="brand__mark" src="assets/logo-mark.webp" alt="" width="36" height="29" />
+      <span class="brand__word">Fans<b>Cash</b></span>
+    </a>
+    <nav class="nav__links" aria-label="Разделы">
+      <a href="oplata.html">Деньги</a>
+      <a href="zashita.html">Безопасность</a>
+      <a href="rost.html">Маркетинг</a>
+      <a href="prodazhi.html">Продажи</a>
+      <a href="vozmozhnosti.html" class="on" aria-current="page">Возможности</a>
+    </nav>
+    <a href="#start" class="btn btn--sm btn--neon">Подключить</a>
+  </header>
+
+  <main id="top">
+    <section class="phero" id="p-bot">
+      <div class="phero__in">
+        <nav class="chap" aria-label="Главы"><a class="chap__home" href="index.html">← FansCash</a><ol><li><a href="oplata.html"><i>1</i><span data-n="1">Деньги</span></a></li><li><a href="zashita.html"><i>2</i><span data-n="2">Безопасность</span></a></li><li><a href="rost.html"><i>3</i><span data-n="3">Маркетинг</span></a></li><li><a href="prodazhi.html"><i>4</i><span data-n="4">Продажи</span></a></li><li class="cur"><a href="vozmozhnosti.html" aria-current="page"><i>5</i><span data-n="5">Возможности</span></a></li></ol></nav>
+        <h1 class="phero__title reveal">Новая механика&nbsp;—<br /><em>это несколько строк</em></h1>
+        <p class="phero__lead reveal">Бот FansCash описан сценарием на&nbsp;своём языке. Новую механику в&nbsp;него дописывает ИИ, команда FansCash или вы&nbsp;сами.</p>
+        <ul class="phero__facts reveal">
+          <li><b>1&nbsp;сек</b><span>до&nbsp;того, как изменение увидят все подписчики</span></li>
+          <li><b>29</b><span>механик в&nbsp;каталоге ниже: любую можно взять за&nbsp;основу</span></li>
+        </ul>
+      </div>
+      <div class="phero__art" aria-hidden="true"><i class="pa pa--bot"></i></div>
+    </section>
+    <section class="section ache" id="ache">
+      <header class="sec-head reveal">
+        <h2>Месяц ожидания<br /><em>одной новой функции</em></h2>
+        <p class="sec-lead">Слева&nbsp;— что происходит без FansCash. Справа&nbsp;— те&nbsp;же события с&nbsp;ним.</p>
+      </header>
+      <div class="duel reveal" id="ac">
+        <div class="duel__head">
+          <div class="duel__legend"><small>Одни и&nbsp;те&nbsp;же события</small><p>Деньги в&nbsp;них: <b data-all></b></p></div>
+          <div class="duel__sum duel__sum--no"><span class="duel__name"><i aria-hidden="true">✕</i>Без FansCash</span><b data-no>$0</b><small data-no-l></small><span class="duel__bar" aria-hidden="true"><i></i></span><p data-no-n></p></div>
+          <div class="duel__sum duel__sum--yes"><span class="duel__name"><i aria-hidden="true">✓</i>С&nbsp;FansCash</span><b data-yes>$0</b><small data-yes-l></small><span class="duel__bar" aria-hidden="true"><i></i></span><p data-yes-n></p></div>
+        </div>
+        <ol class="duel__list" data-go='[["engine",""],["tr",""],["engine",""],["tr",""]]'></ol>
+      </div>
+      <div class="th reveal">
+        <p class="th__t">Готовое работает сразу. <em>Своё&nbsp;— когда понадобится.</em></p>
+        <div class="th__c"><small>Готово сразу</small><p>Механики из&nbsp;каталога: любую можно включить или взять за&nbsp;основу.</p></div>
+        <div class="th__c th__c--own"><small>Своё, если нужно иначе</small><p>Механика, которой нет в&nbsp;каталоге: строки в&nbsp;сценарии вашего бота.</p></div>
+      </div>
+    </section>
+
+    <section class="section eng" id="engine">
+      <div class="uv reveal" id="uv">
+        <div class="uv__head">
+          <h3>Что уже собрано на&nbsp;сценариях</h3>
+          <p>Каждая механика&nbsp;— несколько строк сценария. Если такой нет в&nbsp;вашем боте, её&nbsp;не&nbsp;нужно ждать: её&nbsp;добавляют так&nbsp;же, как в&nbsp;блоке выше.</p>
+        </div>
+        <div class="uv__f" role="tablist" aria-label="Что болит">
+          <button type="button" class="on" data-f="ban">Блокировки<i>5</i></button>
+          <button type="button" data-f="pay">Оплата<i>8</i></button>
+          <button type="button" data-f="keep">Отток<i>5</i></button>
+          <button type="button" data-f="sale">Продажи<i>4</i></button>
+          <button type="button" data-f="ads">Реклама<i>4</i></button>
+          <button type="button" data-f="fun">Вовлечение<i>3</i></button>
+        </div>
+        <ul class="uv__g">
+          <li class="uvc" data-f="ban"><button type="button"><span class="uvc__pain">Канал снесли жалобами на&nbsp;заказ</span><b>Вход в&nbsp;канал только через бота</b><p class="uvc__ben">Бот впускает только тех, кто прошёл через него, и&nbsp;запоминает Telegram&nbsp;ID каждого.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">interaction</em> join {</i><i>    <em class="c-k">call</em> grant_access(<em class="c-s">"promo"</em>)</i><i>}</i></code></button></li>
+          <li class="uvc" data-f="ban"><button type="button"><span class="uvc__pain">Фейки заходят, чтобы пожаловаться</span><b>Вопрос при заявке на&nbsp;вступление</b><p class="uvc__ben">Бот задаёт вопрос до&nbsp;вступления. Аккаунты без ответа в&nbsp;канал не&nbsp;попадают.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">interaction</em> join_check {</i><i>    <em class="c-k">ask</em> why_join</i><i>    <em class="c-k">complete</em> approve</i><i>}</i></code></button></li>
+          <li class="uvc" data-f="ban"><button type="button"><span class="uvc__pain">Канал удалили вместе с&nbsp;постами</span><b>Подписчики получают новый канал</b><p class="uvc__ben">Каждый, у&nbsp;кого есть доступ, получает ссылку на&nbsp;новый канал с&nbsp;той&nbsp;же подпиской.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">if</em> channel.retired {</i><i>    <em class="c-k">text</em> channel_moved</i><i>    <em class="c-k">button</em> join -&gt; join_channel(new)</i><i>}</i></code></button></li>
+          <li class="uvc" data-f="ban"><button type="button"><span class="uvc__pain">О&nbsp;поломке узнаёте от&nbsp;подписчиков</span><b>Бот сам пишет, что сломалось</b><p class="uvc__ben">Не&nbsp;идут платежи, пропали права в&nbsp;канале, не&nbsp;доходят сообщения&nbsp;— в&nbsp;админ-чат приходит предупреждение. После починки оно обновится.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">admin notice</em> health_degraded {</i><i>    <em class="c-k">severity</em> warning</i><i>    <em class="c-k">text</em> health_payments(provider)</i><i>}</i></code></button></li>
+          <li class="uvc" data-f="ban"><button type="button"><span class="uvc__pain">Посты выкладываете в&nbsp;каждый канал вручную</span><b>Бот копирует посты из&nbsp;источника</b><p class="uvc__ben">Вы&nbsp;публикуете в&nbsp;закрытом канале-источнике, а&nbsp;бот переносит пост в&nbsp;канал подписчиков.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">role</em> = <em class="c-s">"copy"</em></i><i><em class="c-k">from</em> = <em class="c-s">"private_source"</em></i></code></button></li>
+          <li class="uvc" data-f="pay"><button type="button"><span class="uvc__pain">Провайдер упал посреди продажи</span><b>Бот сам предлагает другой способ</b><p class="uvc__ben">Сервис не&nbsp;отвечает&nbsp;— бот сразу предлагает Telegram Stars или крипту. Продажа не&nbsp;теряется.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">match</em> results.payment {</i><i>    <em class="c-s">"unavailable"</em> -&gt; <em class="c-k">goto</em> stars_payment</i><i>}</i></code></button></li>
+          <li class="uvc" data-f="pay"><button type="button"><span class="uvc__pain">Российские карты не&nbsp;проходят</span><b>Мир и&nbsp;СБП через код с&nbsp;маркетплейса</b><p class="uvc__ben">Подписчик покупает код картой Мир или через СБП, вводит его в&nbsp;боте, и&nbsp;доступ открывается сам.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">ask</em> code</i><i><em class="c-k">call</em> redeem_code(answers.code) <em class="c-k">as</em> r</i><i><em class="c-s">"granted"</em> -&gt; <em class="c-k">complete</em> granted</i></code></button></li>
+          <li class="uvc" data-f="pay"><button type="button"><span class="uvc__pain">Чарджбеки съедают выручку</span><b>Скидка за&nbsp;оплату криптой</b><p class="uvc__ben">Оплату в&nbsp;блокчейне нельзя отозвать через банк. Скидка переводит подписчиков на&nbsp;крипту.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">offer</em> monthly_crypto {</i><i>    <em class="c-k">price</em> <em class="c-s">"$12"</em>  <em class="c-k">method</em> crypto</i><i>}</i></code></button></li>
+          <li class="uvc" data-f="pay"><button type="button"><span class="uvc__pain">Заплатил меньше&nbsp;— деньги зависли</span><b>Администратору приходит разбор платежа</b><p class="uvc__ben">Видно, сколько ждали и&nbsp;сколько пришло. Выдать доступ или закрыть заказ&nbsp;— одна команда.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">admin notice</em> payment_support_needed {</i><i>    <em class="c-k">severity</em> warning</i><i>    <em class="c-k">text</em> expected_and_received</i><i>}</i></code></button></li>
+          <li class="uvc" data-f="pay"><button type="button"><span class="uvc__pain">С&nbsp;подпиской платят второй раз</span><b>Лишние способы оплаты скрываются</b><p class="uvc__ben">Пока идёт автоподписка, бот убирает кнопки, из-за которых человек заплатил&nbsp;бы дважды за&nbsp;те&nbsp;же дни.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">intent</em> stars_payment {</i><i>    <em class="c-k">if</em> in_window -&gt; <em class="c-k">goto</em> access_channel</i><i>    <em class="c-k">else</em> -&gt; <em class="c-k">view</em> stars_payment</i><i>}</i></code></button></li>
+          <li class="uvc" data-f="pay"><button type="button"><span class="uvc__pain">Прислал меньше&nbsp;— и&nbsp;не&nbsp;знает об&nbsp;этом</span><b>Кнопка доплаты в&nbsp;боте</b><p class="uvc__ben">Денег пришло меньше нужного&nbsp;— бот пишет подписчику и&nbsp;даёт кнопку, чтобы доплатить.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">notification</em> topup {</i><i>    <em class="c-k">when</em> order.topup_needed</i><i>    <em class="c-k">button</em> complete_payment -&gt; <em class="c-k">url</em>(order.continuation_url)</i><i>}</i></code></button></li>
+          <li class="uvc" data-f="pay"><button type="button"><span class="uvc__pain">Сбой оплаты злит покупателей</span><b>Бонусные дни с&nbsp;извинением</b><p class="uvc__ben">Вы&nbsp;начисляете дни тем, кто пытался оплатить во&nbsp;время сбоя. Бот сам пишет им&nbsp;извинение и&nbsp;называет, сколько дней добавил.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">if</em> change.reason == <em class="c-s">"provider_outage"</em> {</i><i>    <em class="c-k">text</em> outage_apology(days = change.days)</i><i>}</i></code></button></li>
+          <li class="uvc" data-f="pay"><button type="button"><span class="uvc__pain">Вернул деньги, а&nbsp;доступ остался</span><b>Возврат забирает оплаченные дни</b><p class="uvc__ben">Заказ на&nbsp;GGSel вернули&nbsp;— бот списывает дни, которые выдал по&nbsp;нему, и&nbsp;сообщает подписчику.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">notification</em> payment_refunded {</i><i>    <em class="c-k">when</em> order.status == <em class="c-s">"refunded"</em></i><i>    <em class="c-k">text</em> payment_refunded_notice(days)</i><i>}</i></code></button></li>
+          <li class="uvc" data-f="keep"><button type="button"><span class="uvc__pain">Уезжает в&nbsp;отпуск и&nbsp;отменяет</span><b>Пауза без потери оплаченных дней</b><p class="uvc__ben">Подписчик ставит доступ на&nbsp;паузу и&nbsp;возвращается, не&nbsp;потеряв ни&nbsp;одного оплаченного дня.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">if</em> scope.paused_paid_time.exists {</i><i>    <em class="c-k">text</em> paid_days_saved(days)</i><i>}</i></code></button></li>
+          <li class="uvc" data-f="keep"><button type="button"><span class="uvc__pain">Боится, что дни сгорят</span><b>Купленные заранее дни копятся</b><p class="uvc__ben">Новые дни начинаются, когда закончатся текущие. Год можно купить заранее.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">text</em> days_saved <em class="c-k">if</em> saves_days</i><i><em class="c-k">when</em> scope.renews -&gt; <em class="c-k">keep</em> stock</i></code></button></li>
+          <li class="uvc" data-f="keep"><button type="button"><span class="uvc__pain">Ушёл и&nbsp;не&nbsp;вернулся</span><b>Скидка через 30&nbsp;дней после ухода</b><p class="uvc__ben">Через месяц после ухода бот предлагает вернуться со&nbsp;скидкой.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">notification</em> winback {</i><i>    <em class="c-k">when</em> scope.state == <em class="c-s">"ended"</em></i><i>    <em class="c-k">when</em> now &gt;= scope.ended_at + <em class="c-n">30 days</em></i><i>}</i></code></button></li>
+          <li class="uvc" data-f="keep"><button type="button"><span class="uvc__pain">Оплатил и&nbsp;не&nbsp;вошёл в&nbsp;канал</span><b>Напоминание через сутки</b><p class="uvc__ben">Если оплативший за&nbsp;день не&nbsp;вступил, бот напомнит и&nbsp;даст кнопку входа.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">notification</em> join_reminder {</i><i>    <em class="c-k">when</em> channel.state == <em class="c-s">"join"</em></i><i>    <em class="c-k">when</em> now &gt;= channel.access_started_at + <em class="c-n">1 day</em></i><i>}</i></code></button></li>
+          <li class="uvc" data-f="keep"><button type="button"><span class="uvc__pain">Новый канал подписчики не&nbsp;замечают</span><b>Приглашение приходит в&nbsp;бот</b><p class="uvc__ben">Добавили канал в&nbsp;подписку&nbsp;— каждый, чей доступ его открывает, получает сообщение с&nbsp;кнопкой входа.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">notification</em> channel_added {</i><i>    <em class="c-k">each</em> channel <em class="c-k">in</em> channels</i><i>    <em class="c-k">when</em> channel.can_join</i><i>    <em class="c-k">once per</em> channel.key</i><i>}</i></code></button></li>
+          <li class="uvc" data-f="sale"><button type="button"><span class="uvc__pain">Смотрят цену и&nbsp;уходят</span><b>Пробный день за&nbsp;$1</b><p class="uvc__ben">Новичок платит $1 за&nbsp;сутки в&nbsp;привате. За&nbsp;2&nbsp;часа до&nbsp;конца бот предлагает месяц.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">offer</em> trial <em class="c-k">if</em> count(payments) == <em class="c-n">0</em></i><i><em class="c-k">notification</em> trial_ends {</i><i>    <em class="c-k">when</em> now &gt;= trial.ends_at - <em class="c-n">2 hours</em></i><i>}</i></code></button></li>
+          <li class="uvc" data-f="sale"><button type="button"><span class="uvc__pain">Платят только за&nbsp;подписку</span><b>Разовый пак поверх подписки</b><p class="uvc__ben">Подписчик с&nbsp;доступом докупает отдельный пак контента в&nbsp;том&nbsp;же боте.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">button</em> buy_pack -&gt; <em class="c-k">goto</em> pack_payment</i><i>    <em class="c-k">if</em> has_access</i></code></button></li>
+          <li class="uvc" data-f="sale"><button type="button"><span class="uvc__pain">VIP не&nbsp;отличается от&nbsp;новичков</span><b>Бонус за&nbsp;6&nbsp;месяцев подряд</b><p class="uvc__ben">Тем, кто платит полгода подряд, бот открывает закрытый стрим.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">text</em> vip_bonus <em class="c-k">if</em> months_paid &gt;= <em class="c-n">6</em></i><i><em class="c-k">button</em> open_stream -&gt; <em class="c-k">url</em>(links.stream)</i></code></button></li>
+          <li class="uvc" data-f="sale"><button type="button"><span class="uvc__pain">Подарок забирают по&nbsp;второму разу</span><b>Предложение только один раз</b><p class="uvc__ben">Бот показывает предложение тем, кто его ещё не&nbsp;брал. Условие задаёте вы.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">eligible</em> = count(claim <em class="c-k">in</em> claims</i><i>    <em class="c-k">if</em> claim.offer == <em class="c-s">"promo"</em>) == <em class="c-n">0</em></i></code></button></li>
+          <li class="uvc" data-f="ads"><button type="button"><span class="uvc__pain">Рекламе нужна своя цена</span><b>Своя цена для подписчиков из&nbsp;ВП</b><p class="uvc__ben">Пришёл по&nbsp;ссылке из&nbsp;@night_city&nbsp;— видит месяц за&nbsp;$12 вместо 15.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">offer</em> monthly_ads {</i><i>    <em class="c-k">when</em> user.source == <em class="c-s">"night_city"</em></i><i>    <em class="c-k">price</em> <em class="c-s">"$12"</em></i><i>}</i></code></button></li>
+          <li class="uvc" data-f="ads"><button type="button"><span class="uvc__pain">Все приходят на&nbsp;одно приветствие</span><b>Своё приветствие под источник</b><p class="uvc__ben">Пришёл из&nbsp;ВП&nbsp;— видит одно приветствие, из&nbsp;X&nbsp;— другое.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">text</em> welcome_vp <em class="c-k">if</em> start.source == <em class="c-s">"vp"</em></i><i><em class="c-k">text</em> welcome_x <em class="c-k">if</em> start.source == <em class="c-s">"x"</em></i></code></button></li>
+          <li class="uvc" data-f="ads"><button type="button"><span class="uvc__pain">Подписчики не&nbsp;приводят друзей</span><b>Друг оплатил&nbsp;— тебе +7&nbsp;дней</b><p class="uvc__ben">Подписчик делится ссылкой. Когда друг оплатит, бот добавит ему 7&nbsp;дней.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">when</em> referral.paid</i><i>    -&gt; <em class="c-k">call</em> grant_days(<em class="c-n">7</em>)</i></code></button></li>
+          <li class="uvc" data-f="ads"><button type="button"><span class="uvc__pain">Холодная аудитория не&nbsp;платит сразу</span><b>Бесплатный канал ведёт в&nbsp;платный</b><p class="uvc__ben">Человек получает бесплатный доступ через бота. Под доступом&nbsp;— ссылка в&nbsp;платный, и&nbsp;в&nbsp;ней записано, из&nbsp;какого бота он&nbsp;пришёл.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">interaction</em> promo_claim {</i><i>    <em class="c-k">call</em> grant_access(<em class="c-s">"promo"</em>) <em class="c-k">as</em> claim</i><i>}</i><i>links.main_bot?start=_bot_{bot_key}</i></code></button></li>
+          <li class="uvc" data-f="fun"><button type="button"><span class="uvc__pain">Не&nbsp;знаете, что снимать дальше</span><b>Голосование подписчиков</b><p class="uvc__ben">Подписчики выбирают тему следующего видео прямо в&nbsp;боте.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">interaction</em> next_video {</i><i>    <em class="c-k">ask</em> topic</i><i>    <em class="c-k">complete</em> thanks</i><i>}</i></code></button></li>
+          <li class="uvc" data-f="fun"><button type="button"><span class="uvc__pain">Случайные люди в&nbsp;привате</span><b>Квиз перед входом</b><p class="uvc__ben">Три вопроса перед вступлением отсекают случайных и&nbsp;подогревают интерес.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">interaction</em> quiz {</i><i>    <em class="c-k">ask</em> favorite  <em class="c-k">ask</em> how_found</i><i>    <em class="c-k">complete</em> welcome</i><i>}</i></code></button></li>
+          <li class="uvc" data-f="fun"><button type="button"><span class="uvc__pain">Недовольные молча уходят</span><b>NPS с&nbsp;вопросом «что улучшить»</b><p class="uvc__ben">Кто поставил 6 или ниже, получает вопрос, что улучшить. Вы&nbsp;узнаёте до&nbsp;того, как человек уйдёт.</p><span class="uvc__how">как это записано</span><code><i><em class="c-k">ask</em> score</i><i><em class="c-k">if</em> answers.score &lt;= <em class="c-n">6</em> -&gt; <em class="c-k">ask</em> why_low</i></code></button></li>
+          <li class="uvc uvc--own" data-f="all"><a href="#tr"><i class="uvc__plus" aria-hidden="true">+</i><span class="uvc__pain">Своя задача</span><b>Опишите её, и&nbsp;команда FansCash соберёт сценарий. Или напишите сами</b></a></li>
+        </ul>
+      </div>
+
+      <div class="ctl reveal" id="ctl"></div>
+      <a class="evt" href="#ache" data-ev="2"><i aria-hidden="true">↑</i><b>События 2, 4</b><span>Запрос в&nbsp;поддержку · Функцию сделали&nbsp;— не&nbsp;такую</span></a>
+      <div class="tr reveal" id="tr">
+        <div class="tr__tabs" role="tablist" aria-label="Три способа работать со сценарием">
+          <button type="button" role="tab" class="on" data-k="0" aria-selected="true"><i>1</i><span><b>Готовые сценарии</b><small>код не&nbsp;нужен</small></span><em></em></button>
+          <button type="button" role="tab" data-k="1" aria-selected="false"><i>2</i><span><b>Под ваш канал</b><small>описываете задачу словами</small></span><em></em></button>
+          <button type="button" role="tab" data-k="2" aria-selected="false"><i>3</i><span><b>Свой сценарий</b><small>пишете на&nbsp;языке FansCash</small></span><em></em></button>
+        </div>
+
+        <div class="tr__panes">
+          <div class="tr__p on" data-k="0" role="tabpanel">
+            <div class="tr__copy">
+              <h3>Подключаете и&nbsp;пользуетесь</h3>
+              <p>Сценарии оплаты, защиты, дожима и&nbsp;опросов уже работают на&nbsp;каналах авторов. Код вы&nbsp;не&nbsp;видите. ИИ-стратег предлагает, что изменить, вы&nbsp;нажимаете «Применить». Если оплат стало меньше&nbsp;— «Откатить».</p>
+              <ul class="tr__get">
+                <li>Совет ИИ вступает в&nbsp;силу одной кнопкой</li>
+                <li>Запасной бот через секунду после блокировки</li>
+                <li>Обновления приходят без остановки бота</li>
+              </ul>
+              <p class="tr__who">Для авторов, которым нужен готовый бот</p>
+              <a href="#start" class="btn btn--neon tr__cta">Подключить FansCash <span class="arr">→</span></a>
+            </div>
+            <div class="tr__vis tv1" aria-hidden="true">
+              <div class="tv__head"><span class="ai-orb"></span><div><b>ИИ-стратег</b><small>по&nbsp;данным вашего канала за&nbsp;30 дней</small></div></div>
+              <div class="tv1__card">
+                <small>Продления</small>
+                <b>Напоминайте о&nbsp;продлении за&nbsp;3&nbsp;дня, а&nbsp;не&nbsp;за&nbsp;1</b>
+                <p>Половина ушедших не&nbsp;успела продлить доступ: напоминание пришло в&nbsp;последний день.</p>
+                <div class="tv1__btns"><span class="tv1__go">Применить</span><span class="tv1__undo">↺ Откатить</span></div>
+              </div>
+              <div class="tv1__done"><i>✓</i><div><b>Сценарий обновлён</b><small>бот работал без остановки · откат доступен</small></div></div>
+              <div class="tv1__res"><small>Продлили доступ · прогноз</small><b>61% <i>→</i> <span>70%</span></b></div>
+            </div>
+          </div>
+
+          <div class="tr__p" data-k="1" role="tabpanel">
+            <div class="tr__copy">
+              <h3>Описываете задачу&nbsp;— ассистент меняет сценарий</h3>
+              <p>Свой тариф, бонус для тех, кто платит полгода, новый вопрос в&nbsp;опросе, своя цепочка дожима. Напишите, что нужно, и&nbsp;ассистент допишет сценарий вашего бота. Если задача сложная, её&nbsp;возьмёт команда FansCash.</p>
+              <ul class="tr__get">
+                <li>Своя механика без найма разработчика</li>
+
+              </ul>
+              <p class="tr__who">Для авторов и&nbsp;агентств с&nbsp;особыми механиками</p>
+              <a href="https://t.me/FansCash?direct" target="_blank" rel="noopener" class="btn btn--ghost tr__cta">Описать задачу <span class="arr">→</span></a>
+            </div>
+            <div class="tr__vis tv2" aria-hidden="true">
+              <div class="tv__head"><span class="tv2__ava">FC</span><div><b>FansCash · команда</b><small>чат поддержки</small></div></div>
+              <div class="tv2__msgs">
+                <div class="tvm tvm--me">Хочу бонус: кто платит 6&nbsp;месяцев подряд, получает доступ к&nbsp;закрытому стриму</div>
+                <div class="tvm">Сделаем. Добавляем экран бонуса в&nbsp;сценарий вашего бота.</div>
+                <div class="tvm tvm--ok"><b>✓ Сценарий проверен и&nbsp;опубликован</b>Версия 14. Оплата, защита и&nbsp;аналитика работают как раньше.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tr__p" data-k="2" role="tabpanel">
+            <div class="tr__copy">
+              <h3>Пишете сценарий сами</h3>
+              <p>Язык FansCash декларативный, как React для веба: вы&nbsp;описываете, что подписчик должен видеть, а&nbsp;не&nbsp;как обновить каждый чат. Движок сам приводит к&nbsp;этому всех подписчиков, включая старые сообщения и&nbsp;кнопки. Сервер, оплата, проверка сценария и&nbsp;аналитика уже готовы.</p>
+              <ul class="tr__get">
+                <li>Любые экраны, кнопки, условия и&nbsp;рассылки</li>
+                <li>Один сценарий для каналов всех ваших моделей</li>
+                
+              </ul>
+              <p class="tr__who">Для агентств и&nbsp;технических команд</p>
+              <a href="https://t.me/FansCash?direct" target="_blank" rel="noopener" class="btn btn--ghost tr__cta">Запросить доступ к&nbsp;языку <span class="arr">→</span></a>
+            </div>
+            <div class="tr__vis tv3" aria-hidden="true">
+              <div class="tv__head"><span class="tv3__dot"></span><div><b>vip_bonus.ui</b><small>тот&nbsp;же бонус, написанный самостоятельно</small></div></div>
+              <pre class="tv3__code"><span class="ln"><span class="c-k">view</span> vip_bonus {</span><span class="ln">    <span class="c-k">text</span> vip_bonus <span class="c-k">if</span> months_paid &gt;= <span class="c-n">6</span></span><span class="ln">    <span class="c-k">button</span> open_stream -&gt; <span class="c-k">url</span>(links.stream)</span><span class="ln">    <span class="c-k">button</span> back -&gt; <span class="c-k">goto</span> home</span><span class="ln">}</span></pre>
+              <div class="tv3__ok"><i></i>check-ui · 0 ошибок · опубликовано</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mcp reveal" id="mcp">
+        <div class="mcp__top">
+          <div class="mcp__intro">
+            <div class="mcp__head">
+              <h3>Подключите <em>свой ИИ</em></h3>
+              <p>Через него можно сделать всё, что делает администратор. Напишите задачу обычными словами, и&nbsp;ассистент сам выполнит нужные операции.</p>
+            </div>
+            <ul class="mcp__ways">
+              <li><span class="mcp__tag">API</span><div><h4>Всё из&nbsp;панели&nbsp;— по&nbsp;API</h4><p>Любую операцию администратора может выполнить ваш скрипт, сервис или ассистент. Описание&nbsp;— в&nbsp;панели администратора.</p></div></li>
+              <li><span class="mcp__tag">MCP</span><div><h4>Документация на&nbsp;<span class="mcp__nw">MCP-сервере</span></h4><p>Сервер описывает операции и&nbsp;интерфейс FansCash. Подключите его, и&nbsp;объяснять это ассистенту вручную не&nbsp;придётся.</p></div></li>
+            </ul>
+          </div>
+
+          <figure class="mcp__chat" role="img" aria-label="Пример: администратор просит поднять цену месяца с $15 до $18, и ассистент выполняет это сам">
+            <div class="mcp__bar" aria-hidden="true"><i></i><b>Ваш ассистент</b><span>FansCash подключён</span></div>
+            <div class="mcp__feed" aria-hidden="true">
+              <p class="mcp__me">Подними цену месяца до&nbsp;$18</p>
+              <ol class="mcp__run">
+                <li>Нашёл тариф «Месяц»</li>
+                <li>Изменил цену в&nbsp;нём</li>
+                <li>Проверил результат</li>
+              </ol>
+              <div class="mcp__done"><small>Месяц</small><p><s>$15</s><span>→</span><b>$18</b></p><em>Готово</em></div>
+            </div>
+          </figure>
+        </div>
+
+        <div class="mcp__vs">
+          <h4>Чем это сильнее привычного конструктора</h4>
+          <div class="mcp__cols">
+            <div class="mcp__col mcp__col--old">
+              <b>Привычный конструктор</b>
+              <ul>
+                <li>Ищете нужный раздел в&nbsp;меню</li>
+                <li>Нажимаете кнопки и&nbsp;заполняете поля сами</li>
+                <li>Автоматизируете то, что предусмотрел разработчик</li>
+              </ul>
+            </div>
+            <div class="mcp__col mcp__col--fc">
+              <b>FansCash</b>
+              <ul>
+                <li>Пишете, что должно получиться</li>
+                <li>Операции выполняет ваш ассистент</li>
+                <li>Поручаете любое действие администратора</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="mcp__any">
+          <div class="mcp__anytext">
+            <h4>Управляйте ботом откуда угодно</h4>
+            <p>Сервер удалённый: запускать его у&nbsp;себя не&nbsp;нужно. Задачу можно поставить с&nbsp;телефона по&nbsp;дороге.</p>
+          </div>
+          <div class="mcp__net">
+            <ul class="mcp__dev" aria-label="Устройства">
+              <li><svg viewBox="0 0 44 40" aria-hidden="true"><rect x="13" y="3" width="18" height="34" rx="4"/><path d="M19 32h6"/></svg>Телефон</li>
+              <li><svg viewBox="0 0 44 40" aria-hidden="true"><rect x="7" y="4" width="30" height="32" rx="4"/><path d="M19 31h6"/></svg>Планшет</li>
+              <li><svg viewBox="0 0 44 40" aria-hidden="true"><rect x="8" y="7" width="28" height="21" rx="3"/><path d="M3 34h38"/></svg>Компьютер</li>
+            </ul>
+            <div class="mcp__wire" aria-hidden="true"><i></i><i></i><i></i></div>
+            <p class="mcp__hub"><span class="mcp__nw">MCP-сервер</span> FansCash</p>
+          </div>
+        </div>
+      </div>
+
+      <details class="dv reveal" id="dv">
+        <summary><span class="dv__ico" aria-hidden="true">&lt;/&gt;</span><span><b>Для разработчиков</b><small>синтаксис, примитивы языка и&nbsp;статическая проверка перед публикацией</small></span><i aria-hidden="true">+</i></summary>
+      <div class="dx" id="dx">
+        <p class="dx-lead">Декларативный предметно-ориентированный язык (DSL) для описания пользовательского интерфейса в&nbsp;мессенджерах. Вы&nbsp;описываете экраны, диалоги и&nbsp;условия, а&nbsp;не&nbsp;последовательность действий. Среда исполнения (runtime) хранит состояние диалогов, при изменении состояния перерисовывает уже отправленные сообщения и&nbsp;выполняет оплату и&nbsp;выдачу доступа через встроенные функции.</p>
+        <div class="dx-api">
+          <p><b>Интерфейс&nbsp;— на&nbsp;языке FansCash</b>Всё, что видит пользователь: экраны, кнопки, диалоги и&nbsp;условия. Перед публикацией сценарий проходит статическую проверку.</p>
+          <p><b>Свой сервис&nbsp;— решение под задачу</b>Интеграции по&nbsp;API и&nbsp;другие способы оплаты зависят от&nbsp;требований сервиса. Разработать решение можно и&nbsp;вместе с&nbsp;ИИ.</p>
+        </div>
+
+        <div class="dx-prims" aria-label="Основные конструкции языка">
+          <button type="button" data-f="purchase" data-n="0"><code>view</code><span>экран как функция от состояния</span></button>
+          <button type="button" data-f="home" data-n="1"><code>intent</code><span>именованное действие: куда ведёт нажатие</span></button>
+          <button type="button" data-f="nps" data-n="0"><code>interaction</code><span>многошаговый диалог с&nbsp;состоянием</span></button>
+          <button type="button" data-f="ggsel" data-n="3"><code>prompt</code><span>запрос ввода и&nbsp;валидация ответа</span></button>
+          <button type="button" data-f="notifications" data-n="0"><code>notification</code><span>сообщение по&nbsp;событию или условию</span></button>
+        </div>
+
+        <div class="dx-ide">
+          <div class="dx-files" role="tablist" aria-label="Файлы сценария">
+            <p>ui/</p>
+            <button type="button" role="tab" data-f="home" aria-selected="false"><b>home.ui</b><small>экраны и маршруты</small></button>
+            <button type="button" role="tab" data-f="purchase" aria-selected="false"><b>purchase.ui</b><small>экран оплаты</small></button>
+            <button type="button" role="tab" data-f="ggsel" aria-selected="false"><b>ggsel.ui</b><small>оплата кодом</small></button>
+            <button type="button" role="tab" data-f="nps" aria-selected="false"><b>nps.ui</b><small>опрос</small></button>
+            <button type="button" role="tab" data-f="notifications" aria-selected="false"><b>notifications.ui</b><small>напоминания</small></button>
+          </div>
+          <div class="dx-code">
+            <div class="dx-code__bar"><b id="dxName">home.ui</b><span>фрагмент</span></div>
+            <div class="dx-code__sc" data-lenis-prevent><pre id="dxCode"></pre></div>
+          </div>
+          <div class="dx-side">
+            <div class="dx-side__tabs" role="tablist" aria-label="Справа от кода">
+              <button type="button" role="tab" class="on" data-v="notes" aria-selected="true">Разбор</button>
+              <button type="button" role="tab" data-v="chat" aria-selected="false">В&nbsp;чате</button>
+            </div>
+            <div class="dx-notes" id="dxNotes" data-lenis-prevent></div>
+            <div class="dx-chat" id="dxChat" data-lenis-prevent hidden></div>
+          </div>
+        </div>
+
+        <div class="dx-pub" data-s="bad">
+          <div class="dx-pub__head">
+            <h4>Что будет с&nbsp;открытыми диалогами после релиза</h4>
+            <p>В&nbsp;чатах остаются старые кнопки и&nbsp;незаконченные диалоги. Что с&nbsp;ними делать, вы&nbsp;объявляете в&nbsp;коде. Выберите изменение.</p>
+          </div>
+          <div class="dx-pub__cases" role="tablist" aria-label="Изменение">
+            <button type="button" role="tab" class="on" data-c="drop" aria-selected="true">Удалить опрос</button>
+            <button type="button" role="tab" data-c="prompt" aria-selected="false">Убрать вопрос из&nbsp;опроса</button>
+            <button type="button" role="tab" data-c="rename" aria-selected="false">Переименовать маршрут</button>
+          </div>
+          <div class="dx-pub__body">
+            <div class="dx-pub__col">
+              <p>изменение</p>
+              <pre class="dx-diff" id="dxDiff"></pre>
+              <button type="button" class="dx-fix" id="dxFix"></button>
+            </div>
+            <div class="dx-pub__col dx-pub__col--log">
+              <p>проверка и&nbsp;публикация</p>
+              <ul class="dx-log" id="dxLog" aria-live="polite"></ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="dx-foot">
+          <ul>
+            <li>История версий и&nbsp;откат</li>
+            <li>Перенос сценария на&nbsp;нового бота</li>
+            <li>Воронка строится из&nbsp;шагов сценария</li>
+          </ul>
+          <a href="https://t.me/FansCash?direct" target="_blank" rel="noopener" class="btn btn--ghost">Запросить доступ к&nbsp;языку <span class="arr">→</span></a>
+        </div>
+      </div>
+      </details>
+    </section>
+
+    <section class="cta" id="start">
+      <svg class="cta__chart" id="ctaChart" viewBox="0 0 1200 360" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="ctaG" x1="0" x2="1"><stop offset="0" stop-color="#ff6788"/><stop offset=".55" stop-color="#ff8ad4"/><stop offset="1" stop-color="#4cf0b2"/></linearGradient><linearGradient id="ctaA" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ff8ad4" stop-opacity=".22"/><stop offset="1" stop-color="#ff8ad4" stop-opacity="0"/></linearGradient></defs><path class="cta__area" id="ctaArea" /><path class="cta__ln" id="ctaLine" /><circle class="cta__dot" id="ctaDot" r="6" /></svg>
+      <h2 class="reveal">Подключите FansCash<br /><em>к&nbsp;своим каналам и&nbsp;ботам</em></h2>
+      <p class="cta__lead reveal">Опишите задачу словами: ИИ&nbsp;предложит изменение сценария, а&nbsp;вы&nbsp;нажмёте «Применить».</p>
+      <ul class="fin reveal" aria-label="Перед подключением">
+        <li class="fin__c">
+          <span class="fin__k">Что вы&nbsp;отдаёте</span>
+          <b class="fin__v">Ничего</b>
+          <p>Каналы и&nbsp;боты остаются на&nbsp;ваших Telegram-аккаунтах, деньги&nbsp;— на&nbsp;вашем аккаунте у&nbsp;провайдера или в&nbsp;кошельке. Отключить FansCash можно в&nbsp;любой момент.</p>
+        </li>
+        <li class="fin__c fin__c--hot" data-fc-cta>
+          <span class="fin__k"><span data-c="days">7 дней</span> без&nbsp;бота</span>
+          <b class="fin__v" data-c-wrap hidden>$<span data-c="lost"></span></b>
+          <a class="fin__v fin__v--q" href="zashita.html#bancost" data-c-empty>Посчитать <span class="arr">→</span></a>
+          <p>Столько теряет канал по&nbsp;вашим числам, если Telegram заблокирует бота. С&nbsp;FansCash запасной бот включается за&nbsp;секунду.</p>
+        </li>
+        <li class="fin__c">
+          <span class="fin__k">Прогноз ВП</span>
+          <b class="fin__v">У&nbsp;обоих</b>
+          <p>Прогноз подписчиков и&nbsp;оплат от&nbsp;ВП считается, только когда оба канала на&nbsp;FansCash. Пригласите партнёра&nbsp;— прогноз заработает у&nbsp;вас и&nbsp;у&nbsp;него.</p>
+        </li>
+      </ul>
+      <a href="#" class="btn btn--neon btn--xl magnetic reveal">Подключить FansCash <span class="arr">→</span></a>
+      <p class="cta__alt reveal">Нужна своя механика? <a href="https://t.me/FansCash?direct" target="_blank" rel="noopener">Опишите задачу</a> или <a href="https://t.me/FansCash?direct" target="_blank" rel="noopener">запросите доступ к&nbsp;языку</a></p>
+    </section>
+  <section class="route-next" aria-label="Дальше по порядку">
+    <a class="route-next__a" href="index.html">
+      <span><span class="route-next__k">Последний раздел</span><span class="route-next__t">На главную страницу</span></span>
+      <span class="route-next__arr" aria-hidden="true">→</span>
+    </a>
+  </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot__row">
+      <span class="brand__word">Fans<b>Cash</b></span>
+      <nav aria-label="Ссылки"><a href="https://t.me/FansCash" target="_blank" rel="noopener">Telegram</a><a href="https://t.me/FansCash?direct" target="_blank" rel="noopener">Поддержка</a></nav>
+      <span class="age">18+</span>
+    </div>
+    <div class="foot__legal">
+      <details class="foot__more">
+        <summary>Подробнее о&nbsp;FansCash</summary>
+        <div class="foot__text">
+      <p>FansCash — программное обеспечение для разработки ботов, приложений и&nbsp;сервисов для мессенджеров и&nbsp;других платформ. В&nbsp;его состав входят собственный декларативный предметно-ориентированный язык (DSL), предназначенный для описания пользовательского интерфейса, и&nbsp;среда исполнения (runtime) сценариев. Среда исполнения проверяет корректность сценария перед публикацией, обеспечивает версионирование с&nbsp;возможностью отката к&nbsp;предыдущей версии и&nbsp;перенос сценария вместе с&nbsp;базой пользователей на&nbsp;новый экземпляр приложения. Сценарии могут создаваться и&nbsp;изменяться с&nbsp;применением систем искусственного интеллекта: поддерживаются любые большие языковые модели (LLM); по&nbsp;умолчанию используются модели компании Anthropic, при этом пользователь вправе подключить собственную модель. Доступ к&nbsp;FansCash из&nbsp;ИИ-ассистентов обеспечивает собственный MCP-сервер (Model Context Protocol), поэтому работать со&nbsp;сценариями можно с&nbsp;любого устройства: смартфона, планшета или компьютера.</p>
+      <p>Для приёма платежей в&nbsp;криптовалюте FansCash предоставляет собственный платёжный шлюз; можно подключить и&nbsp;сторонних провайдеров. Оплата принимается в&nbsp;Ethereum и&nbsp;EVM-совместимых сетях в&nbsp;нативных монетах, стейблкоинах (USDT, USDC, DAI и&nbsp;др.) и&nbsp;токенах ERC‑20 и&nbsp;зачисляется на&nbsp;кошелёк автора смарт-контрактом. Подписка с&nbsp;автоматическим продлением работает на&nbsp;собственном смарт-контракте FansCash, прошедшем формальную верификацию (formal verification): его инварианты (invariants) и&nbsp;свойства безопасности (safety properties) заданы формальной спецификацией (formal specification) и&nbsp;математически доказаны для всех достижимых состояний, а&nbsp;не&nbsp;только проверены тестами. Пользователь однократно подписывает разрешение (approve), и&nbsp;контракт списывает не&nbsp;больше установленной суммы и&nbsp;не&nbsp;чаще установленного периода; отзыв разрешения прекращает списания. Платежи через сторонние сервисы обрабатывает соответствующий сервис, а&nbsp;не&nbsp;FansCash.</p>
+        </div>
+      </details>
+      <p class="foot__age">Сервис предназначен для лиц старше 18&nbsp;лет. © 2026</p>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/site.37a89a8eba.js"></script>
+</body>
+</html>
